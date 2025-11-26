@@ -1,0 +1,5 @@
+{
+  "name": "Agent Protocol V1",
+  "description": "A React-based implementation of the AI Agent Prototype. Features a live agent orchestrator using Gemini 2.5 Flash, real-time action logging, tool usage simulation, and interactive plan visualization.",
+  "requestFramePermissions": []
+}
